@@ -1,0 +1,10 @@
+amseg==2.3
+pytesseract
+pdf2image
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+notebook
+gradio

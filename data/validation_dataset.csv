@@ -1,0 +1,17 @@
+﻿question,expected_intent
+ምዝገባ የሚጀምረው መቼ ነው?,registration_date
+What day does registration begin?,registration_date
+fetna bmin ken nw?,exam_date
+What is the examination date?,exam_date
+የዶርም ምደባዬን የት አያለሁ?,dorm_assignment
+yet dorm lay nw yetemedebkut?,dorm_assignment
+Is it possible to switch dorm rooms?,dorm_transfer
+dorm mekayer echilalehu?,dorm_transfer
+What paperwork is needed to register?,registration_documents
+ለምዝገባ ምን ማስረጃ ልያዝ?,registration_documents
+timirt mche yijemral?,class_start
+On which date will lessons begin?,class_start
+How can I repair my car?,unknown
+What is the price of gold?,unknown
+የአየር ሁኔታው እንዴት ነው?,unknown
+film yet laye?,unknown

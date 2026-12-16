@@ -1,0 +1,9 @@
+﻿question,expected_intent,writing_style,overlap,baseline_prediction,improved_prediction,hybrid_prediction
+አንድ የዶርም ክፍል ለስንት ሰው ነው?,dorm_capacity,Amharic,False,unknown,unknown,unknown
+ስመዘገብ የሚጠየቁት ሰነዶች ምንድን ናቸው?,registration_documents,Amharic,False,unknown,unknown,unknown
+lemizgba mn documents yasfelgal,registration_documents,Romanized,False,unknown,unknown,unknown
+Could you tell me when we will take our exams?,exam_date,English,False,unknown,unknown,unknown
+How do I find my assigned dorm room?,dorm_assignment,English,False,freshman_section,freshman_section,freshman_section
+How many people stay in one dormitory room?,dorm_capacity,English,False,unknown,unknown,unknown
+Am I allowed to move to another dorm room?,dorm_transfer,English,False,unknown,unknown,unknown
+ምግብ እንዴት ማብሰል እችላለሁ?,unknown,Out of domain,False,registrar_contact,registrar_contact,registrar_contact

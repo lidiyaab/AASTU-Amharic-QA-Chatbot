@@ -1,0 +1,122 @@
+[
+  {
+    "question":"የምዝገባ ቀን መቼ እንደሆነ ማወቅ እፈልጋለሁ",
+    "improved_prediction":"registration_date"
+  },
+  {
+    "question":"ፈተና የምንወስድበት ቀን መቼ ነው?",
+    "improved_prediction":"exam_date"
+  },
+  {
+    "question":"የተመደብኩበትን የዶርም ክፍል እንዴት አገኛለሁ?",
+    "improved_prediction":"dorm_assignment"
+  },
+  {
+    "question":"አንድ የዶርም ክፍል ለስንት ሰው ነው?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"ከተመደብኩበት ዶርም ወደ ሌላ መቀየር ይቻላል?",
+    "improved_prediction":"dorm_transfer"
+  },
+  {
+    "question":"ስመዘገብ የሚጠየቁት ሰነዶች ምንድን ናቸው?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"ትምህርት የምንጀምርበት ቀን መቼ ነው?",
+    "improved_prediction":"class_start"
+  },
+  {
+    "question":"የሬጅስትራር ስልክ ወይም ኢሜይል ማግኘት እችላለሁ?",
+    "improved_prediction":"registrar_contact"
+  },
+  {
+    "question":"mzgba yemijemrew mche nw",
+    "improved_prediction":"registration_date"
+  },
+  {
+    "question":"ftn yemnwesdbt ken mche nw",
+    "improved_prediction":"exam_date"
+  },
+  {
+    "question":"yetemedebkut dorm endet lawek",
+    "improved_prediction":"dorm_assignment"
+  },
+  {
+    "question":"and dorm lay snt sew nw yemnorew",
+    "improved_prediction":"dorm_capacity"
+  },
+  {
+    "question":"lela dorm mekeyer ychlal",
+    "improved_prediction":"dorm_transfer"
+  },
+  {
+    "question":"lemizgba mn documents yasfelgal",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"tmhrt yemijemrbets ken mche nw",
+    "improved_prediction":"class_start"
+  },
+  {
+    "question":"registrar silk weym email endet lagegnew",
+    "improved_prediction":"registrar_contact"
+  },
+  {
+    "question":"What is the scheduled registration date?",
+    "improved_prediction":"registration_date"
+  },
+  {
+    "question":"Could you tell me when we will take our exams?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"How do I find my assigned dorm room?",
+    "improved_prediction":"freshman_section"
+  },
+  {
+    "question":"How many people stay in one dormitory room?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"Am I allowed to move to another dorm room?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"Which certificates should I submit when registering?",
+    "improved_prediction":"registration_documents"
+  },
+  {
+    "question":"What is the starting date for classes?",
+    "improved_prediction":"class_start"
+  },
+  {
+    "question":"Where can I get the registrar's phone or email?",
+    "improved_prediction":"registrar_contact"
+  },
+  {
+    "question":"How do I bake a cake?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"What is the capital of Japan?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"ምግብ እንዴት ማብሰል እችላለሁ?",
+    "improved_prediction":"registrar_contact"
+  },
+  {
+    "question":"የእግር ኳስ ጨዋታውን ማን አሸነፈ?",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"bunaa endet ayseral",
+    "improved_prediction":"unknown"
+  },
+  {
+    "question":"film min limelket",
+    "improved_prediction":"unknown"
+  }
+]

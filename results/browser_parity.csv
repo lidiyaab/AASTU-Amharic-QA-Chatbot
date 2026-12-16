@@ -1,0 +1,31 @@
+﻿question,expected,actual,score,match
+የምዝገባ ቀን መቼ እንደሆነ ማወቅ እፈልጋለሁ,registration_date,registration_date,0.49442077810151125,True
+ፈተና የምንወስድበት ቀን መቼ ነው?,exam_date,exam_date,0.7648349888802253,True
+የተመደብኩበትን የዶርም ክፍል እንዴት አገኛለሁ?,dorm_assignment,dorm_assignment,0.4510235855747929,True
+አንድ የዶርም ክፍል ለስንት ሰው ነው?,unknown,unknown,0.29085450649779443,True
+ከተመደብኩበት ዶርም ወደ ሌላ መቀየር ይቻላል?,dorm_transfer,dorm_transfer,0.5164232158061877,True
+ስመዘገብ የሚጠየቁት ሰነዶች ምንድን ናቸው?,unknown,unknown,0.25664985812370217,True
+ትምህርት የምንጀምርበት ቀን መቼ ነው?,class_start,class_start,0.4840403873146747,True
+የሬጅስትራር ስልክ ወይም ኢሜይል ማግኘት እችላለሁ?,registrar_contact,registrar_contact,0.6706785972013075,True
+mzgba yemijemrew mche nw,registration_date,registration_date,0.8153662425660693,True
+ftn yemnwesdbt ken mche nw,exam_date,exam_date,0.8646907397246301,True
+yetemedebkut dorm endet lawek,dorm_assignment,dorm_assignment,0.7949803604791454,True
+and dorm lay snt sew nw yemnorew,dorm_capacity,dorm_capacity,0.710755510154142,True
+lela dorm mekeyer ychlal,dorm_transfer,dorm_transfer,0.5306708009733542,True
+lemizgba mn documents yasfelgal,unknown,ambiguous,0.5111027685029331,True
+tmhrt yemijemrbets ken mche nw,class_start,class_start,0.7344540557780271,True
+registrar silk weym email endet lagegnew,registrar_contact,registrar_contact,0.5771682893214922,True
+What is the scheduled registration date?,registration_date,registration_date,0.6302916179745618,True
+Could you tell me when we will take our exams?,unknown,unknown,0.3452000501751095,True
+How do I find my assigned dorm room?,freshman_section,freshman_section,0.4480239032851802,True
+How many people stay in one dormitory room?,unknown,ambiguous,0.5076856180226487,True
+Am I allowed to move to another dorm room?,unknown,unknown,0.32658974132214796,True
+Which certificates should I submit when registering?,registration_documents,registration_documents,0.4223424066294571,True
+What is the starting date for classes?,class_start,class_start,0.6207932808388779,True
+Where can I get the registrar's phone or email?,registrar_contact,registrar_contact,0.45188151038563795,True
+How do I bake a cake?,unknown,unknown,0.2030189092271807,True
+What is the capital of Japan?,unknown,unknown,0.38042398107533637,True
+ምግብ እንዴት ማብሰል እችላለሁ?,registrar_contact,registrar_contact,0.573565311064425,True
+የእግር ኳስ ጨዋታውን ማን አሸነፈ?,unknown,unknown,0.1577641540782368,True
+bunaa endet ayseral,unknown,unknown,0.3025264786911645,True
+film min limelket,unknown,unknown,0.39268822959450084,True

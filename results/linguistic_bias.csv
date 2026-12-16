@@ -1,0 +1,13 @@
+﻿Model,Writing Style,Questions,Accuracy
+baseline,Amharic,8,0.75
+baseline,Romanized,8,0.5
+baseline,English,8,0.5
+baseline,Out of domain,6,0.8333333333333334
+improved,Amharic,8,0.75
+improved,Romanized,8,0.875
+improved,English,8,0.5
+improved,Out of domain,6,0.8333333333333334
+hybrid,Amharic,8,0.75
+hybrid,Romanized,8,0.875
+hybrid,English,8,0.5
+hybrid,Out of domain,6,0.8333333333333334

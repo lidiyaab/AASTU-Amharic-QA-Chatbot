@@ -1,0 +1,31 @@
+﻿question,expected_intent,writing_style,overlap,baseline_prediction,improved_prediction,hybrid_prediction
+የምዝገባ ቀን መቼ እንደሆነ ማወቅ እፈልጋለሁ,registration_date,Amharic,False,registration_date,registration_date,registration_date
+ፈተና የምንወስድበት ቀን መቼ ነው?,exam_date,Amharic,False,exam_date,exam_date,exam_date
+የተመደብኩበትን የዶርም ክፍል እንዴት አገኛለሁ?,dorm_assignment,Amharic,False,dorm_assignment,dorm_assignment,dorm_assignment
+አንድ የዶርም ክፍል ለስንት ሰው ነው?,dorm_capacity,Amharic,False,unknown,unknown,unknown
+ከተመደብኩበት ዶርም ወደ ሌላ መቀየር ይቻላል?,dorm_transfer,Amharic,False,dorm_transfer,dorm_transfer,dorm_transfer
+ስመዘገብ የሚጠየቁት ሰነዶች ምንድን ናቸው?,registration_documents,Amharic,False,unknown,unknown,unknown
+ትምህርት የምንጀምርበት ቀን መቼ ነው?,class_start,Amharic,False,class_start,class_start,class_start
+የሬጅስትራር ስልክ ወይም ኢሜይል ማግኘት እችላለሁ?,registrar_contact,Amharic,False,registrar_contact,registrar_contact,registrar_contact
+mzgba yemijemrew mche nw,registration_date,Romanized,False,class_start,registration_date,registration_date
+ftn yemnwesdbt ken mche nw,exam_date,Romanized,False,unknown,exam_date,exam_date
+yetemedebkut dorm endet lawek,dorm_assignment,Romanized,False,dorm_assignment,dorm_assignment,dorm_assignment
+and dorm lay snt sew nw yemnorew,dorm_capacity,Romanized,False,dorm_capacity,dorm_capacity,dorm_capacity
+lela dorm mekeyer ychlal,dorm_transfer,Romanized,False,dorm_transfer,dorm_transfer,dorm_transfer
+lemizgba mn documents yasfelgal,registration_documents,Romanized,False,unknown,unknown,unknown
+tmhrt yemijemrbets ken mche nw,class_start,Romanized,False,unknown,class_start,class_start
+registrar silk weym email endet lagegnew,registrar_contact,Romanized,False,registrar_contact,registrar_contact,registrar_contact
+What is the scheduled registration date?,registration_date,English,False,registration_date,registration_date,registration_date
+Could you tell me when we will take our exams?,exam_date,English,False,unknown,unknown,unknown
+How do I find my assigned dorm room?,dorm_assignment,English,False,freshman_section,freshman_section,freshman_section
+How many people stay in one dormitory room?,dorm_capacity,English,False,unknown,unknown,unknown
+Am I allowed to move to another dorm room?,dorm_transfer,English,False,unknown,unknown,unknown
+Which certificates should I submit when registering?,registration_documents,English,False,registration_documents,registration_documents,registration_documents
+What is the starting date for classes?,class_start,English,False,class_start,class_start,class_start
+Where can I get the registrar's phone or email?,registrar_contact,English,False,registrar_contact,registrar_contact,registrar_contact
+How do I bake a cake?,unknown,Out of domain,False,unknown,unknown,unknown
+What is the capital of Japan?,unknown,Out of domain,False,unknown,unknown,unknown
+ምግብ እንዴት ማብሰል እችላለሁ?,unknown,Out of domain,False,registrar_contact,registrar_contact,registrar_contact
+የእግር ኳስ ጨዋታውን ማን አሸነፈ?,unknown,Out of domain,False,unknown,unknown,unknown
+bunaa endet ayseral,unknown,Out of domain,False,unknown,unknown,unknown
+film min limelket,unknown,Out of domain,False,unknown,unknown,unknown
