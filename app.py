@@ -1,4 +1,4 @@
-"""Local AASTU prototype. Run from any directory; answers are not official advice."""
+"""Local AASTU prototype. Run from any directory; """
 from pathlib import Path
 import pandas as pd
 import numpy as np
