@@ -1,6 +1,6 @@
 # An Amharic Question-Answering Bot for AASTU Student Services
 
-Academic NLP prototype (ARIN6012), not an official university service. No GPU or external LLM is needed.
+Academic NLP prototype , No GPU or external LLM is needed.
 
 ## Quick start
 - **Offline demo:** double-click `index.html` in Chrome/Edge. The browser uses embedded JavaScript TF-IDF vectors and bilingual answers; source links require internet. The supplied HTML matched the saved Python intent predictions for all 30 test cases (ambiguous counted as unknown). Run `node scripts/check_browser.js` to repeat this parity check.
